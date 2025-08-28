@@ -1,0 +1,200 @@
+/* ESTILOS GERAIS*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #f4f4f4;
+    text-align: center;
+    margin: 20px 0;
+}
+
+h2 {
+    color: #26415c;
+    text-align: center;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 10px auto;
+    max-width: 700px;
+    text-align: justify;
+}
+
+section {
+    margin: 20px auto;
+    max-width: 800px;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 300px;
+    border-radius: 8px;
+}
+
+/* FORMULÁRIO */
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form input, form textarea, form button {
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form button {
+    background-color: #003366;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #0055aa;
+}
+
+/* MENU DE NAVEGAÇÃO*/
+nav {
+    background-color: #e6e6e6;
+    padding: 10px 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: bold;
+}
+
+a:hover {
+  color: #842706;
+  text-decoration: underline;
+}
+
+
+/* RODAPÉ */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+/* ESTILO ESPECÍFICO: INDEX */
+#pagina-index section img {
+    max-width: 250px;
+}
+
+/* ESTILO ESPECÍFICO: SOBRE MIM */
+#pagina-sobre img {
+    margin: 20px auto;
+    max-width: 350px;
+    border-radius: 8px;    
+}
+
+
+/* ESTILO ESPECÍFICO: FORMAÇÃO */
+#pagina-formacao h2 {
+    color: #003366;
+    margin-top: 20px;
+    text-align: center;
+}
+
+#pagina-formacao section {
+    background-color: #ffffff;
+    padding: 40px;
+    margin: 20px auto;
+    max-width: 700px;
+    border-left: 5px solid #003366;
+    text-align: justify;
+}
+
+
+/* ESTILO ESPECÍFICO: PORTFÓLIO */
+#pagina-portfolio h2 {
+    color: #003366;
+    margin-top: 20px;
+    text-align: center;
+}
+
+#pagina-portfolio section {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 4px solid #003366; 
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    text-align: justify;
+}
+
+#pagina-portfolio a {
+    display: inline-block;
+    margin-top: 8px;
+    color: #0066cc;
+    font-weight: bold;
+}
+
+#pagina-portfolio img {
+    max-width: 750px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* ESTILO ESPECÍFICO: CONTATO */
+#pagina-contato ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 10px auto;
+    max-width: 700px;
+}
+
+#pagina-contato li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+#pagina-contato a {
+    color: #0066cc;
+    font-weight: bold;
+}
+
+#pagina-contato section {
+    max-width: 500px; 
+    margin: 20px auto;  
+}
